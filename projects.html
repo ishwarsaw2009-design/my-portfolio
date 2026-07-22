@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Ishwar Saw</title>
+    <meta name="description" content="Projects created by Ishwar Saw, Full Stack Developer.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav aria-label="Main Navigation">
+        <a href="index.html" class="logo">Ishwar Saw</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<section class="projects-section" aria-labelledby="projects-heading">
+    <h1 id="projects-heading" class="fade-in">My Projects</h1>
+
+    <!-- Project 1 -->
+    <article class="project-card fade-in">
+        <h2>Personal Portfolio Website</h2>
+        <p>A modern and responsive portfolio website created to showcase my skills, projects and experience.</p>
+        <p><strong>Technologies:</strong> HTML5, CSS3, JavaScript</p>
+        <a href="#" aria-label="View Portfolio Project">View Project</a>
+    </article>
+
+    <!-- Project 2 -->
+    <article class="project-card fade-in">
+        <h2>ShopKart - E-Commerce Website</h2>
+        <p>ShopKart is an e-commerce website project designed to display products and provide a simple online shopping experience.</p>
+        <p><strong>Technologies:</strong> HTML5, CSS3, JavaScript</p>
+        <p><strong>Status:</strong> Currently Improving</p>
+        <a href="https://ishwarsaw2009-design.github.io/shopkart/" target="_blank"  rel="noopener noreferrer" aria-level="Visit ShopKart Project">Live Project</a>
+    </article>
+
+    <!-- Project 3 -->
+    <article class="project-card fade-in">
+        <h2>Calculator Application</h2>
+        <p>A simple calculator application with user-friendly interface and basic arithmetic operations.</p>
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+        <a href="#" aria-label="View Calculator Project">View Project</a>
+    </article>
+
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Ishwar Saw. All Rights Reserved.</p>
+</footer>
+
+<script>
+    // Scroll animation
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry, index) => {
+            if (entry.isIntersecting) {
+                setTimeout(() => {
+                    entry.target.classList.add('visible');
+                }, index * 150); // 150ms delay between each element
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+
+</body>
+
+</html>
