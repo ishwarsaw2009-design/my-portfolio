@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary Meta Tags & SEO -->
+    <title>Ishwar Saw | 3D Futuristic Portfolio & Full Stack Developer</title>
+    <meta name="title" content="Ishwar Saw | 3D Futuristic Portfolio & Full Stack Developer">
+    <meta name="description"
+        content="Official 3D Animated Portfolio of Ishwar Saw - Creative Full Stack Developer. Discover futuristic WebGL experiences, interactive projects, education timeline, and skills.">
+    <meta name="keywords" content="Ishwar Saw, Full Stack Developer, WebGL Portfolio, 3D Website, HTML5, CSS3, JavaScript, React, Computer Science">
+    <meta name="author" content="Ishwar Saw">
+
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ishwarsaw2009-design.github.io/portfolio/">
+    <meta property="og:title" content="Ishwar Saw | Full Stack Developer Portfolio">
+    <meta property="og:description" content="Explore the futuristic 3D WebGL interactive portfolio of Ishwar Saw.">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Three.js & GSAP CDN Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Ambient Mesh Glow Backgrounds -->
+    <div class="bg-ambient-glow glow-1"></div>
+    <div class="bg-ambient-glow glow-2"></div>
+
+    <!-- WebGL 3D Canvas Background -->
+    <canvas id="canvas-3d"></canvas>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav aria-label="Main Navigation">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">IS</div>
+                    <span>Ishwar Saw</span>
+                </a>
+
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="projects.html" class="nav-cta">View All Work</a></li>
+                </ul>
+
+                <button class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    ☰
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- ================= HERO SECTION ================= -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <div class="hero-badge reveal">
+                            <span class="status-dot"></span>
+                            Available for Projects & Opportunities
+                        </div>
+
+                        <h1 class="hero-title reveal">
+                            Hello, I'm <br>
+                            <span class="gradient-text">Ishwar Saw</span>
+                        </h1>
+
+                        <div class="hero-subtitle reveal">
+                            <span>⚡</span> Full Stack Developer & Tech Enthusiast
+                        </div>
+
+                        <p class="hero-description reveal">
+                            Building modern, responsive, and high-performance digital experiences. I turn ideas into elegant code with interactive 3D elements and intuitive user interfaces.
+                        </p>
+
+                        <div class="hero-actions reveal">
+                            <a href="#projects" class="btn btn-primary">
+                                View My Work <span>→</span>
+                            </a>
+                            <a href="#contact" class="btn btn-secondary">
+                                Contact Me
+                            </a>
+                        </div>
+
+                        <div class="hero-stats-row reveal">
+                            <div class="stat-item">
+                                <h4>3+</h4>
+                                <p>Featured Web Projects</p>
+                            </div>
+                            <div class="stat-item">
+                                <h4>10+</h4>
+                                <p>Technologies & Skills</p>
+                            </div>
+                            <div class="stat-item">
+                                <h4>CSE</h4>
+                                <p>Engineering Scholar</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-indicator" aria-label="Scroll down to About section">
+                <div class="mouse-icon">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll Down</span>
+            </a>
+        </section>
+
+
+        <!-- ================= ABOUT SECTION ================= -->
+        <section id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text reveal-left">
+                        <span class="section-tag">Biography</span>
+                        <h2 class="section-title">Driven by Curiosity, <br><span class="gradient-text">Crafting Tomorrow's Web</span></h2>
+                        
+                        <p>
+                            I'm <strong>Ishwar Saw</strong>, a Full Stack Developer focused on building modern, responsive, and user-friendly web applications. I enjoy solving complex logic problems, writing clean modular code, and creating seamless digital solutions.
+                        </p>
+
+                        <div class="highlight-box">
+                            "Great software comes from understanding both the art of code and the user's journey."
+                        </div>
+
+                        <p>
+                            Currently pursuing my <strong>Diploma in Computer Science Engineering (CSE)</strong> at <strong>RKDF University (2025–2030)</strong>, I am constantly expanding my knowledge in algorithms, web frameworks, object-oriented design, and interactive graphics.
+                        </p>
+                    </div>
+
+                    <div class="info-cards-grid reveal-right">
+                        <div class="glass-card tilt-card info-card">
+                            <div class="info-card-icon">🚀</div>
+                            <h3>Innovation First</h3>
+                            <p>Creating futuristic UI/UX with smooth WebGL animations and sleek glass design.</p>
+                        </div>
+                        <div class="glass-card tilt-card info-card">
+                            <div class="info-card-icon">💡</div>
+                            <h3>Problem Solving</h3>
+                            <p>Strong algorithmic fundamentals in C, C++, Data Structures, and OOPs concepts.</p>
+                        </div>
+                        <div class="glass-card tilt-card info-card">
+                            <div class="info-card-icon">💻</div>
+                            <h3>Modern Tech</h3>
+                            <p>Expertise in HTML5, CSS3, JavaScript, Basic React.js, Git & GitHub workflows.</p>
+                        </div>
+                        <div class="glass-card tilt-card info-card">
+                            <div class="info-card-icon">🤝</div>
+                            <h3>Collaboration</h3>
+                            <p>Excellent communication skills and passion for open-source teamwork.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= SKILLS SECTION ================= -->
+        <section id="skills">
+            <div class="container">
+                <div class="center-header reveal">
+                    <span class="section-tag">Technical Proficiency</span>
+                    <h2 class="section-title">My Tech <span class="gradient-text">Stack & Toolkit</span></h2>
+                    <p class="section-subtitle">A collection of languages, frameworks, and engineering concepts I work with.</p>
+                </div>
+
+                <div class="skills-filter reveal">
+                    <button class="filter-btn active" data-filter="all">All Skills</button>
+                    <button class="filter-btn" data-filter="web">Web & Frontend</button>
+                    <button class="filter-btn" data-filter="languages">Languages & Core</button>
+                    <button class="filter-btn" data-filter="tools">Tools & Soft Skills</button>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- HTML5 -->
+                    <div class="glass-card tilt-card skill-card reveal" data-category="web">
+                        <div class="skill-header">
+                            <div class="skill-icon">🌐</div>
+                            <div class="skill-info">
+                                <h3>HTML5</h3>
+                                <span>Semantic & Accessible</span>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress-fill" data-progress="95%"></div>
+                        </div>
+                    </div>
+
+                    <!-- CSS3 -->
+                    <div class="glass-card tilt-card skill-card reveal" data-category="web">
+                        <div class="skill-header">
+                            <div class="skill-icon">🎨</div>
+                            <div class="skill-info">
+                                <h3>CSS3 / Flexbox / Grid</h3>
+                                <span>Responsive & Glassmorphic</span>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress-fill" data-progress="90%"></div>
+                        </div>
+                    </div>
+
+                    <!-- JavaScript -->
+                    <div class="glass-card tilt-card skill-card reveal" data-category="web">
+                        <div class="skill-header">
+                            <div class="skill-icon">⚡</div>
+                            <div class="skill-info">
+                                <h3>JavaScript (ES6+)</h3>
+                                <span>DOM, Async & WebGL</span>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress-fill" data-progress="85%"></div>
+                        </div>
+                    </div>
+
+                    <!-- React.js -->
+                    <div class="glass-card tilt-card skill-card reveal" data-category="web">
+                        <div class="skill-header">
+                            <div class="skill-icon">⚛️</div>
+                            <div class="skill-info">
+                                <h3>Basic React.js</h3>
+                                <span>Component Architecture</span>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress-fill" data-progress="70%"></div>
+                        </div>
+                    </div>
+
+                    <!-- C Programming -->
+                    <div class="glass-card tilt-card skill-card reveal" data-category="languages">
+                        <div class="skill-header">
+                            <div class="skill-icon">⚙️</div>
+                            <div class="skill-info">
+                                <h3>C Programming</h3>
+                                <span>Memory & Logic</span>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress-fill" data-progress="82%"></div>
+                        </div>
+                    </div>
+
+                    <!-- C++ Programming -->
+                    <div class="glass-card tilt-card skill-card reveal" data-category="languages">
+                        <div class="skill-header">
+                            <div class="skill-icon">🚀</div>
+                            <div class="skill-info">
+                                <h3>C++ Programming</h3>
+                                <span>Performance & Systems</span>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress-fill" data-progress="80%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Data Structures -->
+                    <div class="glass-card tilt-card skill-card reveal" data-category="languages">
+                        <div class="skill-header">
+                            <div class="skill-icon">📊</div>
+                            <div class="skill-info">
+                                <h3>Data Structures</h3>
+                                <span>Arrays, Trees & Graphs</span>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress-fill" data-progress="78%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Problem Solving & OOPs -->
+                    <div class="glass-card tilt-card skill-card reveal" data-category="languages">
+                        <div class="skill-header">
+                            <div class="skill-icon">🧩</div>
+                            <div class="skill-info">
+                                <h3>OOPs & Problem Solving</h3>
+                                <span>Clean Architecture</span>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress-fill" data-progress="85%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Git & GitHub -->
+                    <div class="glass-card tilt-card skill-card reveal" data-category="tools">
+                        <div class="skill-header">
+                            <div class="skill-icon">🐙</div>
+                            <div class="skill-info">
+                                <h3>Git & GitHub</h3>
+                                <span>Version Control & Deployment</span>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress-fill" data-progress="88%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Communication -->
+                    <div class="glass-card tilt-card skill-card reveal" data-category="tools">
+                        <div class="skill-header">
+                            <div class="skill-icon">💬</div>
+                            <div class="skill-info">
+                                <h3>Communication Skills</h3>
+                                <span>Teamwork & Leadership</span>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress-fill" data-progress="90%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= PROJECTS SECTION ================= -->
+        <section id="projects">
+            <div class="container">
+                <div class="center-header reveal">
+                    <span class="section-tag">Featured Work</span>
+                    <h2 class="section-title">Interactive <span class="gradient-text">Projects</span></h2>
+                    <p class="section-subtitle">Real-world applications built with clean code and cutting-edge web technologies.</p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <!-- Project 1: ShopKart -->
+                    <article class="glass-card tilt-card project-card reveal">
+                        <div class="project-thumb-wrapper">
+                            <img src="images/shopkart.png" alt="ShopKart E-Commerce Preview" class="project-thumb" loading="lazy">
+                            <div class="project-overlay"></div>
+                            <span class="project-badge">Live E-Commerce</span>
+                        </div>
+
+                        <div class="project-body">
+                            <h3 class="project-title">ShopKart — E-Commerce Website</h3>
+                            <p class="project-desc">
+                                A feature-rich online shopping web platform displaying product catalogs, interactive cart mechanics, responsive grid structures, and modern visual styling.
+                            </p>
+                            
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">GitHub Pages</span>
+                            </div>
+
+                            <div class="project-footer">
+                                <a href="https://ishwarsaw2009-design.github.io/shopkart/" target="_blank" rel="noopener noreferrer" class="btn-icon-link">
+                                    <span>Live Demo</span> ↗
+                                </a>
+                                <button class="btn-icon-link" data-project-trigger="shopkart">
+                                    <span>Details</span> 🔍
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ExpenseGuard AI -->
+                    <article class="glass-card tilt-card project-card reveal">
+                        <div class="project-thumb-wrapper">
+                            <img src="images/expenseguard.png" alt="ExpenseGuard AI Preview" class="project-thumb" loading="lazy">
+                            <div class="project-overlay"></div>
+                            <span class="project-badge">AI Finance</span>
+                        </div>
+
+                        <div class="project-body">
+                            <h3 class="project-title">ExpenseGuard AI – Smart Expense Tracker</h3>
+                            <p class="project-desc">
+                                ExpenseGuard AI is a smart expense management platform designed to help users track, organize, and understand their expenses with an intuitive and modern interface.
+                            </p>
+                            
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">AI</span>
+                                <span class="tech-tag">GitHub Pages</span>
+                            </div>
+
+                            <div class="project-footer">
+                                <a href="https://ishwarsaw2009-design.github.io/ExpenseGuard-AI/" target="_blank" rel="noopener noreferrer" class="btn-icon-link">
+                                    <span>Live Demo</span> ↗
+                                </a>
+                                <button class="btn-icon-link" data-project-trigger="expenseguard">
+                                    <span>Details</span> 🔍
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: 3D Portfolio Website -->
+                    <article class="glass-card tilt-card project-card reveal">
+                        <div class="project-thumb-wrapper">
+                            <img src="images/shopkart.png" alt="3D Animated Portfolio Preview" class="project-thumb" loading="lazy">
+                            <div class="project-overlay"></div>
+                            <span class="project-badge">3D WebGL</span>
+                        </div>
+
+                        <div class="project-body">
+                            <h3 class="project-title">Personal Portfolio Website</h3>
+                            <p class="project-desc">
+                                A high-performance 3D developer portfolio featuring Three.js procedural WebGL geometries, mouse raycasting, glassmorphism, 3D tilt cards, and smooth scroll reveals.
+                            </p>
+                            
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">Three.js</span>
+                                <span class="tech-tag">JavaScript ES6+</span>
+                            </div>
+
+                            <div class="project-footer">
+                                <a href="index.html" class="btn-icon-link">
+                                    <span>Live Demo</span> ↗
+                                </a>
+                                <button class="btn-icon-link" data-project-trigger="portfolio">
+                                    <span>Details</span> 🔍
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Calculator Application -->
+                    <article class="glass-card tilt-card project-card reveal">
+                        <div class="project-thumb-wrapper">
+                            <img src="images/shopkart.png" alt="Calculator App Preview" class="project-thumb" loading="lazy">
+                            <div class="project-overlay"></div>
+                            <span class="project-badge">Web Application</span>
+                        </div>
+
+                        <div class="project-body">
+                            <h3 class="project-title">Calculator Application</h3>
+                            <p class="project-desc">
+                                An interactive arithmetic calculator application designed with a sleek user interface, immediate operation feedback, and error-handling calculation logic.
+                            </p>
+                            
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+
+                            <div class="project-footer">
+                                <a href="projects.html" class="btn-icon-link">
+                                    <span>View Project</span> ↗
+                                </a>
+                                <button class="btn-icon-link" data-project-trigger="calculator">
+                                    <span>Details</span> 🔍
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= EXPERIENCE & EDUCATION TIMELINE ================= -->
+        <section id="experience">
+            <div class="container">
+                <div class="center-header reveal">
+                    <span class="section-tag">Career & Education</span>
+                    <h2 class="section-title">My Academic <span class="gradient-text">Timeline</span></h2>
+                    <p class="section-subtitle">Milestones and educational foundations in Computer Science Engineering.</p>
+                </div>
+
+                <div class="timeline">
+                    <!-- Education 1 -->
+                    <div class="timeline-item reveal-left">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-card timeline-content">
+                            <span class="timeline-date">2025 – 2030</span>
+                            <h3>Diploma in Computer Science Engineering (CSE)</h3>
+                            <p class="timeline-institution">RKDF University</p>
+                            <p>
+                                Specializing in core Computer Science fundamentals, Software Engineering, Object-Oriented Programming (C++/Java), Web Technologies, Data Structures, and Systems Architecture.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Education 2 -->
+                    <div class="timeline-item reveal-right">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-card timeline-content">
+                            <span class="timeline-date">Completed in 2025</span>
+                            <h3>Secondary Education (10th)</h3>
+                            <p class="timeline-institution">Catholic Ashram School Bhurkunda</p>
+                            <p>
+                                Completed secondary education with strong analytical skills, mathematics, science foundation, and computer literacy.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= ACHIEVEMENTS / CERTIFICATIONS ================= -->
+        <section id="achievements">
+            <div class="container">
+                <div class="center-header reveal">
+                    <span class="section-tag">Recognitions</span>
+                    <h2 class="section-title">Certifications & <span class="gradient-text">Achievements</span></h2>
+                    <p class="section-subtitle">Continuous growth and commitment to technical excellence.</p>
+                </div>
+
+                <div class="achievements-grid">
+                    <div class="glass-card tilt-card achievement-card reveal">
+                        <div class="achievement-badge-icon">🎓</div>
+                        <div class="achievement-info">
+                            <h3>Full Stack Web Development</h3>
+                            <p>Mastery of modern HTML5, CSS3, JavaScript, responsive design patterns, and deployment pipelines.</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card tilt-card achievement-card reveal">
+                        <div class="achievement-badge-icon">🏆</div>
+                        <div class="achievement-info">
+                            <h3>Data Structures & Problem Solving</h3>
+                            <p>Demonstrated proficiency in algorithmic problem solving, recursion, memory management, and OOPs in C & C++.</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card tilt-card achievement-card reveal">
+                        <div class="achievement-badge-icon">⭐</div>
+                        <div class="achievement-info">
+                            <h3>Git & Open Source Contributor</h3>
+                            <p>Active repository maintenance, version control workflows, and GitHub open-source project management.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= CONTACT SECTION ================= -->
+        <section id="contact">
+            <div class="container">
+                <div class="center-header reveal">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Let's Build Something <span class="gradient-text">Extraordinary</span></h2>
+                    <p class="section-subtitle">Have a project in mind or want to collaborate? Feel free to reach out anytime.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Details -->
+                    <div class="contact-info-column reveal-left">
+                        <div class="contact-info-list">
+                            <a href="mailto:ishwarsaw1609@gmail.com" class="contact-item">
+                                <div class="contact-icon">✉️</div>
+                                <div class="contact-details">
+                                    <h4>EMAIL ADDRESS</h4>
+                                    <p>ishwarsaw1609@gmail.com</p>
+                                </div>
+                            </a>
+
+                            <a href="tel:9263800830" class="contact-item">
+                                <div class="contact-icon">📞</div>
+                                <div class="contact-details">
+                                    <h4>PHONE / MOBILE</h4>
+                                    <p>+91 9263800830</p>
+                                </div>
+                            </a>
+
+                            <a href="https://wa.me/919263800830" target="_blank" rel="noopener noreferrer" class="contact-item">
+                                <div class="contact-icon">💬</div>
+                                <div class="contact-details">
+                                    <h4>WHATSAPP DIRECT</h4>
+                                    <p>+91 9263800830</p>
+                                </div>
+                            </a>
+                        </div>
+
+                        <h4 style="font-family: var(--font-mono); font-size: 0.9rem; color: var(--text-muted); margin-bottom: 16px;">
+                            CONNECT ON SOCIAL MEDIA
+                        </h4>
+
+                        <div class="social-links">
+                            <a href="https://github.com/ishwarsaw2009-design" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub Profile">
+                                🐙
+                            </a>
+                            <a href="https://linkedin.com/in/ishwar-saw-a50b84381" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn Profile">
+                                💼
+                            </a>
+                            <a href="https://wa.me/919263800830" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp Message">
+                                📱
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="glass-card reveal-right">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">YOUR FULL NAME</label>
+                                <input type="text" id="name" name="name" class="form-control" placeholder="Enter your full name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">YOUR EMAIL ADDRESS</label>
+                                <input type="email" id="email" name="email" class="form-control" placeholder="name@example.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">PHONE NUMBER</label>
+                                <input type="tel" id="phone" name="phone" class="form-control" placeholder="+91 9263800830" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">YOUR MESSAGE</label>
+                                <textarea id="message" name="message" class="form-control" placeholder="Tell me about your project or opportunity..." required></textarea>
+                            </div>
+
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="terms" required>
+                                <label for="terms">I agree to be contacted regarding this message.</label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">
+                                Send Message 🚀
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Project Detail Modal Popup -->
+    <div id="project-modal" class="modal-overlay">
+        <div class="modal-window">
+            <button class="modal-close" aria-label="Close modal">✕</button>
+            <h3 class="modal-title" style="font-size: 1.8rem; margin-bottom: 6px;">Project Title</h3>
+            <p class="modal-subtitle gradient-text" style="font-family: var(--font-mono); font-size: 0.9rem; margin-bottom: 20px;">Project Subtitle</p>
+
+            <p class="modal-desc" style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 24px;">Project description...</p>
+
+            <div class="modal-tech" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 30px;">
+                <!-- Tech tags inserted dynamically -->
+            </div>
+
+            <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+                <a href="#" class="modal-live btn btn-primary" target="_blank" rel="noopener noreferrer">
+                    Visit Live Demo ↗
+                </a>
+                <a href="#" class="modal-github btn btn-secondary" target="_blank" rel="noopener noreferrer">
+                    Source Code 🐙
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2026 Ishwar Saw. All Rights Reserved. Built with WebGL, HTML5 & modern CSS3.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Engine -->
+    <script src="script.js"></script>
+</body>
+
+</html>
